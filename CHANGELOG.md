@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+- 在 DSH 0.2.2-rc.5 上重新验证：客户端 UI 基元开发依赖升到 rc.5，设置卡仍由真实 `SettingsFormModel` 执行，全部回归测试通过。
+- 对比 rc.3 与 rc.5 的使用面：`conversation.composer.dock`、`plugins.item`、`ctx.configForms`、`ctx.slots`、`ctx.remote.credentials`、`webServer.register`/`getOrigin` 均未出现破坏性变更，本插件代码无需改动。
+- 兼容性声明保持 `>=0.2.2-rc.1 <0.2.3-0`，rc.5 直接满足该范围，无需为 rc.5 单独改声明或申请豁免。
+
 ## 0.2.1
 
 - 在 DSH 0.2.2-rc.3 上重新验证：设置卡改用 rc.3 的 `SettingsFormModel` 执行，43 项回归测试全部通过。
